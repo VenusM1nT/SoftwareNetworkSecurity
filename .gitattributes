@@ -1,0 +1,16 @@
+﻿* text=auto
+*.sh   text eol=lf
+*.py   text eol=lf
+*.c    text eol=lf
+*.mjs  text eol=lf
+*.md   text eol=lf
+*.ps1  text eol=crlf
+EX2A/attachments/ret2text            binary
+EX2A/attachments/ret2shellcode       binary
+EX2A/attachments/ret2shellcode_rwx   binary
+EX2A/attachments/ret2syscall         binary
+EX2A/attachments/ret2libc1           binary
+EX2A/attachments/ret2libc2           binary
+EX2A/attachments/ret2libc3           binary
+EX2A/attachments/smallest            binary
+EX2A/attachments/libc-2.23-i386.so   binary

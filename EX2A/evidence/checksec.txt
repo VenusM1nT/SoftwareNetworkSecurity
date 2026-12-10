@@ -1,0 +1,9 @@
+二进制                  arch     NX      PIE    Canary  RELRO   
+ret2text             i386     on      False  False   Partial 
+ret2shellcode        i386     on      False  False   Partial 
+ret2shellcode_rwx    i386     on      False  False   Partial 
+ret2syscall          i386     on      False  False   Partial 
+ret2libc1            i386     on      False  False   Partial 
+ret2libc2            i386     on      False  False   Partial 
+ret2libc3            i386     on      False  False   Partial 
+smallest             amd64    on      False  False   None    

