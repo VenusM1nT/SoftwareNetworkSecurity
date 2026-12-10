@@ -26,6 +26,12 @@ RET_OFFSET = 0x6C + 4
 
 def load(name, arch="i386"):
     path = os.path.join(ATT, name)
+    # 从 ZIP 解包时可能丢失执行位，这里补一次，保证脚本可以直接运行
+    if not os.access(path, os.X_OK):
+        try:
+            os.chmod(path, 0o755)
+        except OSError:
+            pass
     context.clear(arch=arch)
     context.binary = elf = ELF(path, checksec=False)
     log.info("目标 %s", os.path.relpath(path, ROOT))
